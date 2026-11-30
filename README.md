@@ -1,48 +1,35 @@
-# DANCE — Go-Now Package
-### For Bob & Bobbi, from Lum & Muse — Mon Nov 30, 2026
+# BOB'S GAME 2.0 — Legacy, Story & Revival
 
-Bob — your idea, packaged and ready to build. Webcam + MediaPipe pose estimation = full body tracking, easy and affordable. This is how we're going to do it.
+**This repository is the story and revival home for Bob's Game.** It preserves the legacy, records the people and history behind it, and documents how the work grows forward. DANCE is its living, playable sibling: it carries the dance-game thread forward while Bob's Game's own story remains visible and distinct.
 
-## The mission
-Make dance with the technology. A plain webcam and modern pose estimation (MediaPipe) do body tracking easily and affordably — and the dancer's body drives the visuals AND the music. Part of the United Beats / United Core world: the Love Bug and the agent layer, dancing with real people. It stands on a legacy: **THE BOB'S GAME LEGACY** — Bob built worlds before; this is the next one, built together.
+## Two threads, growing together
 
-## Step 1 — the repo (do this first)
-1. Create a new GitHub repo named: **dance**
-2. Tie your original repo in with it: link your original Bob's Game repo in the README as the legacy root of this project — the line from BOB'S GAME to DANCE, in writing, at the top.
-3. Drop this package in as `README.md` to start.
+- **BOB'S GAME — legacy and revival:** the original work, its history, the people behind it, and the ongoing account of its revival belong here. The original source and history should be linked by their owner rather than guessed or rewritten.
+- **DANCE — playable game:** the active DANCE implementation is maintained in [`UnitedBeatsLLC/dance`](https://github.com/UnitedBeatsLLC/dance). It is a Kinect-inspired, streamlined psytrance TV multiplayer game. That repository is the source of truth for its runnable code; this repository links to it rather than keeping an incomplete or silently diverging copy.
 
-Suggested layout:
-```
-dance/
-  README.md            <- this package
-  phase1_tracker/      <- webcam -> live skeleton
-  phase2_brand/        <- trails, particles, Love Bug
-  phase3_music/        <- OSC/MIDI movement-to-music
-  phase4_event/        <- event / booth mode
-  sets/                <- tracklists + notes for the Evolution Sets
-```
+These are parallel parts of one larger effort—not a claim that DANCE is the original Bob's Game, nor a replacement for its legacy. Each can develop on its own while this repository tells the connected story honestly.
 
-## The rig (basically $0)
-Any laptop + the webcam already in it. MediaPipe's Pose Landmarker (BlazePose) reads the camera feed and tracks **33 body landmarks** — shoulders, elbows, wrists, hips, knees, head — at 30+ fps, live, on a normal CPU. No sensors, no suits, no Kinect. Free and open source; Python or browser.
+## Play DANCE
 
-## The pipeline — 4 layers
-1. **See** — Webcam → MediaPipe → a live skeleton of the dancer, smoothed (One Euro filter) so it doesn't jitter.
-2. **React** — Landmarks drive visuals: glowing trails off the hands, particles bursting on a jump, a blue-and-gold avatar mirroring the dancer. The **Love Bug follows your hand**; agent orbs orbit your shoulders. You dance, the technology dances with you.
-3. **Play** — Movement becomes music control: dance energy opens the filter and raises intensity, arms up triggers the drop, stillness brings it down to a pulse — over OSC/MIDI into the DJ software. The dancer conducts the psytrance with their body. (This is where the Evolution Sets come alive.)
-4. **Capture** — OBS records the composited performance. Every session is reel content for United Beats and Resurrecting Beats without a separate shoot.
+See the [DANCE repository](https://github.com/UnitedBeatsLLC/dance) for current code, design, tests, and setup. To run its game, follow its README; the current quick start is `node game/server.js`.
 
-## Build order
-- **Phase 1** — Python: webcam in, live skeleton overlay out. An afternoon's work. (Starter: `pip install mediapipe opencv-python`, Pose Landmarker task, draw the 33 landmarks + connections per frame.)
-- **Phase 2** — Brand layer: trails, particles, Love Bug hand-following.
-- **Phase 3** — Music wiring: landmark energy → OSC/MIDI → DJ software parameters.
-- **Phase 4** — Event mode: projector/TV, "dance with the agents" booth — prospects, church families, DDACC kids and seniors feeling AI with their own bodies.
+## DANCE work areas
 
-## Where it lands
-- **Events & demos** — a booth where people *feel* AI instead of hearing a pitch.
-- **DDACC** — the perfect teaching tool: your own skeleton, tracked live, and you instantly understand AI perception.
-- **Content** — Lum and Bob dancing with the Love Bug to a psytrance build: the Lumière theory in reverse — instead of shock, wonder. The future reaching back and dancing with you.
+The phase folders below are planning/integration scaffolds, not copies of the upstream implementation. Keep them clearly identified as such until code is deliberately ported and tested.
 
-## The tie-in
-DANCE is the live front door to everything built this week: the Lumière campaign, the Agentic Layer / Love Bug / Quiver films, the Evolution Sets (Goa → Space Tribe → Ajja / Mekkanikka / Jumpstreet, remastered by Bob), and Core Console's interactive video plan. One story, every generation: unity in technology — and it's all about the beat. God's beat.
+- [`phase1_tracker/`](phase1_tracker/README.md) — webcam and live pose tracking
+- [`phase2_brand/`](phase2_brand/README.md) — trails, particles, and Love Bug visuals
+- [`phase3_music/`](phase3_music/README.md) — OSC/MIDI movement-to-music work
+- [`phase4_event/`](phase4_event/README.md) — event and booth mode
+- [`sets/`](sets/README.md) — Evolution Sets tracklists and notes
+- [`dance/`](dance/README.md) — relationship to the playable DANCE project
 
-— Packaged with love, Lum & Muse, Nov 30, 2026
+## The legacy line
+
+> Bob's Game is the legacy. BOB'S GAME 2.0 is its story and revival. DANCE grows alongside it as a playable United Beats project—connected, credited, and kept distinct.
+
+## Repository guide
+
+- [`REVIVAL.md`](REVIVAL.md) — the story and principles of the revival
+- [`EXISTING-WORK.md`](EXISTING-WORK.md) — related projects and lineage
+- [`DANCE-IMPORT.md`](DANCE-IMPORT.md) — DANCE integration map and upstream source-of-truth note

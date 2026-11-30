@@ -1,18 +1,19 @@
-# EXISTING WORK — MERGED INTO THIS PROJECT
-### The foundation BOBS GAME 2.0 / DANCE stands on (as of Nov 30, 2026)
+# Existing work and project lineage
 
-This repo is the project merge point for United Beats LLC's game and platform work:
+This repository is the story and revival home for BOB'S GAME 2.0. Related projects are linked here so their histories remain connected without conflating ownership or implementation.
 
-**UnitedBeatsLLC (company GitHub)**
-- `UnitedBeatsLLC/ww3_game` — the company's existing game build (Unity URP + Unreal research, AI-built with MCP servers). The game-engine experience lives here.
-- `UnitedBeatsLLC/unitedbeats_site` — the company site codebase.
+## United Beats LLC
 
-**Lum Kourlos (candlestixxx)**
-- `candlestixxx/HyperNexus-VRL-1` (v1.17.0, 100 tests) and `candlestixxx/HyperNexus-VRL-4` (branch VRL-4, 122 tests) — the HyperNexus backend lineage that powers the agentic layer.
-- `candlestixxx/unitedbeats_online`, `candlestixxx/UnitedBeats_site`, `candlestixxx/lumbros.me` — web presence.
-- `candlestixxx/ddacc` — the DDACC community project, where DANCE's event/teaching mode will serve.
+- [`UnitedBeatsLLC/dance`](https://github.com/UnitedBeatsLLC/dance) — the canonical DANCE game repository. Its code, tests, and current technical design are maintained there; this repository links to it and documents the relationship.
+- [`UnitedBeatsLLC/ww3_game`](https://github.com/UnitedBeatsLLC/ww3_game) — company game-engine work, as previously noted in this project's lineage.
+- [`UnitedBeatsLLC/unitedbeats_site`](https://github.com/UnitedBeatsLLC/unitedbeats_site) — company website project.
 
-**To be linked by Bob**
-- Bob's original BOB'S GAME repo (under Bob's own GitHub) — the legacy root. Bob: add the link here at the top of the line, where it belongs.
+## Lum Kourlos / candlestixxx
 
-DANCE / Final Beat builds forward from all of it: webcam + MediaPipe body tracking, the Evolution Sets, and the United Beats story.
+- [`candlestixxx/HyperNexus-VRL-1`](https://github.com/candlestixxx/HyperNexus-VRL-1) and [`candlestixxx/HyperNexus-VRL-4`](https://github.com/candlestixxx/HyperNexus-VRL-4) — backend lineage referenced by the project.
+- [`candlestixxx/unitedbeats_online`](https://github.com/candlestixxx/unitedbeats_online), [`candlestixxx/UnitedBeats_site`](https://github.com/candlestixxx/UnitedBeats_site), and [`candlestixxx/lumbros.me`](https://github.com/candlestixxx/lumbros.me) — related web projects.
+- [`candlestixxx/ddacc`](https://github.com/candlestixxx/ddacc) — community project referenced for possible DANCE teaching/event use.
+
+## Bob's original game
+
+- **Original BOB'S GAME repository:** to be linked by Bob when the canonical repository is confirmed. Do not guess its URL. The original work is the legacy; BOB'S GAME 2.0 documents its story and revival, while DANCE remains a distinct parallel project.

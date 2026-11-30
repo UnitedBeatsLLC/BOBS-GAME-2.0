@@ -1,8 +1,8 @@
 # DANCE integration scaffold
 
-This repository now has the DANCE work areas requested in the original go-now package. The canonical DANCE game and source remain in [UnitedBeatsLLC/dance](https://github.com/UnitedBeatsLLC/dance); this commit creates documentation scaffolding here and does **not** copy or vendor that repository's implementation.
+The canonical DANCE project is maintained at [UnitedBeatsLLC/dance](https://github.com/UnitedBeatsLLC/dance). This repository creates planning areas for a future integration; it does not duplicate or vendor the upstream code. See [`dance/README.md`](dance/README.md) for the relationship and source-of-truth policy.
 
-## Layout
+## Work areas
 
 - [`phase1_tracker/`](phase1_tracker/README.md) — webcam input and live body/skeleton tracking.
 - [`phase2_brand/`](phase2_brand/README.md) — trails, particles, and Love Bug visuals.
@@ -10,4 +10,4 @@ This repository now has the DANCE work areas requested in the original go-now pa
 - [`phase4_event/`](phase4_event/README.md) — event and booth mode.
 - [`sets/`](sets/README.md) — Evolution Sets tracklists and notes.
 
-The upstream repository currently has its playable game under `game/`, design material under `docs/`, and supporting tools under `tools/`. Treat that repository as the source of truth until code is intentionally ported into these phase folders.
+Use the upstream repository for current game code and tests. Port code only as a deliberate, attributed, tested change.

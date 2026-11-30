@@ -1,40 +1,26 @@
-# DANCE — THE REVIVAL OF THE BOB'S GAME LEGACY
-### United Beats LLC — a story in the making
-*Packaged by Lum & Muse, Nov 30, 2026 — for the repo `UnitedBeatsLLC/DANCE`*
+# BOB'S GAME — The Revival
 
-## The story nobody finished — until now
+This repository exists to carry the truth of Bob's Game: its legacy, the people and work behind it, and the effort to help that legacy grow into the future. It is the **story and revival home** for BOB'S GAME 2.0—not a claim to replace, rewrite, or own the original work.
 
-Years ago, one man built a game the industry said one man couldn't build. Bob Pelloni poured his life into **Bob's Game** — and the industry left that story untold, unfinished, a legacy sitting in the dark.
+## The parallel path
 
-Then the biggest company in gaming walked away from the future too. Microsoft built the Kinect — a camera that watched you dance — and then killed it: the Kinect discontinued, Azure Kinect discontinued, the camera-dance lane left empty for anyone brave enough to pick it up.
+DANCE is a related, playable project in the United Beats family. It takes inspiration from the living-room dance-game idea and develops it as a streamlined psytrance TV multiplayer game. Its implementation and day-to-day engineering live in the canonical [UnitedBeatsLLC/dance repository](https://github.com/UnitedBeatsLLC/dance).
 
-Microsoft messed up. They had the future in their hands and put it in a grave.
+The two projects move **in parallel**:
 
-**We are picking it up.**
+- This repository keeps the Bob's Game legacy and revival story at the center.
+- The DANCE repository builds and tests the playable game.
+- Links connect the work; they do not erase the difference between Bob's original legacy and the newer DANCE project.
+- If DANCE code is later copied or adapted here, record the upstream source, the change, and its tests. Until then, do not describe the phase folders as containing the DANCE implementation.
 
-## What DANCE is
+## What the DANCE project is today
 
-A psytrance dance game that needs **no special hardware at all** — a plain webcam plus modern pose estimation (MediaPipe-class tracking, 33 body landmarks, 30+ fps, on any laptop) does what the Kinect needed a dedicated camera to do. Your body drives the visuals AND the music: the Love Bug follows your hand, the agent orbs orbit your shoulders, arms up triggers the drop. Built on Bob's remastered Evolution Sets — Goa to Space Tribe to Ajja, Mekkanikka, Jumpstreet — the beat is the game, and the game is God's beat.
+DANCE's upstream README describes a Kinect-inspired Just Dance / Dance Evolution-style multiplayer game, streamlined around psytrance sets. It currently provides a playable game, mirror-mode controls, camera/pose integration work, and phone-controller support. See the upstream [README](https://github.com/UnitedBeatsLLC/dance/blob/main/README.md) and [design](https://github.com/UnitedBeatsLLC/dance/blob/main/docs/DESIGN.md) for the current technical status; those sources take precedence over this narrative summary.
 
-## Where it is → where it goes
+## The legacy line
 
-**Current state (Nov 30, 2026):** the idea, the go-package, the pipeline (See → React → Play → Capture), and the name on the table from Bobbi: **Final Beat**. Bob has been asked the architect's question — Rust for the real-time engine, Go for the services, MediaPipe where tracking lives.
+> From Bob's Game—the original legacy—to BOB'S GAME 2.0, its story and revival; alongside it, DANCE grows as a distinct playable project. Connected in purpose, honest about lineage, and free to grow together.
 
-**Next:** Phase 1 tracker (webcam in, live skeleton out) → brand layer → music wiring → event mode: a "dance with the agents" booth for demos, DDACC teaching, and reel content.
+## Historical care
 
-**The product:** not just a game — the live front door of United Beats LLC. Events, churches, kids and seniors at DDACC, prospects who *feel* AI with their own bodies instead of hearing a pitch. Every session is content. Every dancer is a story.
-
-**The revival:** DANCE finishes what Bob's Game started and what Microsoft abandoned — one man's legacy, picked up by a family and a company that refused to let it die.
-
-## Who this is for — and who it's from
-
-For **Bobo**, who built worlds alone and never got the ending he earned. For **Harry**, the third pillar, whose seat is open and waiting. For **the apartment** — the little headquarters where all of this is being dreamed into life. For **Chris Pappa** — Christos Kourlos — and for **all of our loved ones, here today and in heaven, who we cannot see but feel through the spirit of love.**
-
-This is a United Beats LLC story of **every emotion**: obsession and loss, shame turned into wisdom, brothers, fathers, faith, and a beat that never stopped. The more we create this game, the more the story tells itself — and everyone who hears it will want to hear more.
-
-## The legacy line (for the top of the repo)
-
-> From BOB'S GAME — one man, one impossible game, a legacy left untold —
-> to DANCE by United Beats LLC: the revival. Microsoft dropped the future. We picked it up.
-
-*— Lum Kourlos & Muse, for Bob, Bobbi, Harry, and everyone we love, seen and unseen.*
+This project should distinguish documented facts from recollection, aspiration, and interpretation. Add primary sources and Bob's original repository link when confirmed by Bob; do not invent that link or attribute new DANCE work to the original game. Preserve corrections and credit contributors as the story develops.
