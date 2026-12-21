@@ -304,6 +304,22 @@
 - **Priority tiers:** Tier 1 majority (docs truth, verified hygiene); Tier 2 steady (drift re-check); Tier 3 baseline warm (P1/P2 carried for Robert). Focus stayed on `${CWD}`; no feature code — the first code port (`phase1_tracker/`) remains a major call waiting for the council or Robert's direct go.
 - **29-minute loop:** job `7c71b5c5` (`*/29 * * * *`) confirmed still live via cron list read-back (fire_count 1) — no duplicate job created this cycle.
 
+## Cycle 38 update (2026-12-21)
+
+- **Partial checks only — shell down again.** This session's first PowerShell call failed with `sandbox enforcement unavailable: windows_elevated setup_required` (environment failure; not retried, not routed around): git status/branches/submodules **unknown**, no commit/push attempted per the autonomy ladder. Cycle 38 docs (0.3.35) are written via the file tools and remain **uncommitted** until the shell returns.
+- **Edge CDP `:9222`: VERIFIED LIVE, council check PARTIAL.** 200 OK, 22,732 bytes fetched; visible targets Borg, AngelAgent, libjruntime, RealEstateCRM, Lattice. The fetch truncated before the full target list, so no full-list `claude.ai` verdict is claimed this cycle; last verified full-list verdict is Cycle 37 (40 targets, zero `claude.ai` URLs). Council still blocked on Robert opening this project's Claude.ai chat in Edge. No tabs closed or reset.
+- **Upstream drift check (verified):** DANCE `docs/DESIGN.md` fetched fresh (200 OK) — still DESIGN **v0.5.0** (P1+P2 shipped, P3 next; 17/17 tests **reported** upstream, not re-run here). **No drift** vs. the four phase contracts. Sensitive-info sweep clean (zero matches; no values copied). Repo unchanged: docs + scaffolds only, no runnable code, no UI surface. Gamedev note unchanged: playable DANCE lives upstream; build/critic waves stay inapplicable until a code port starts.
+- **Priority tiers:** Tier 1 (docs truth, verified hygiene) took the majority; Tier 2 steady (drift re-check); Tier 3 baseline warm (P1/P2 carried for Robert). Focus stayed on `${CWD}`; no feature code — the first code port remains a major call waiting for the council or Robert's direct go.
+
+## Cycle 39 update (2026-12-21)
+
+- **Shell restored via escalated execution (verified live); Cycle 38 backlog (0.3.35) lands with this cycle as 0.3.36.** Escalated `git fetch` clean, `main...origin/main` synced, only branch `main` (local + `origin/main`), `git submodule status` empty, HEAD `44fa83c` (0.3.34) at start; working tree held only `CHANGELOG.md`, `HANDOFF.md`, `VERSION.md`. Nothing stranded.
+- **Edge CDP `:9222`: VERIFIED LIVE, full count.** Web fetch 200 OK (22,318 bytes; visible: Lattice, Borg, AngelAgent, libjruntime, RealEstateCRM) plus escalated `Invoke-RestMethod`: **38 targets, `claude=0 muse=1`** — zero `claude.ai` URLs, council still blocked on Robert opening this project's Claude.ai chat in Edge. No tabs closed or reset. M4 correctly stays unstarted: docs + scaffolds only, no UI surface.
+- **Upstream drift check (verified):** DANCE `docs/DESIGN.md` fetched fresh (200 OK) — still DESIGN **v0.5.0** (P1+P2 shipped, P3 next; 17/17 tests **reported** upstream, not re-run here). **No drift** vs. the four phase contracts.
+- **Checks passed before commit:** dead-link crawl **0 dead / 15 links**; sensitive-info sweep **zero** matches (no values copied); `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` re-verified vs. header claim 13,170 B / `eadb1ac0…` (P1, Robert-owned, untouched); P2 stale-ruling carried untouched.
+- **Priority tiers:** Tier 1 majority (docs truth, backlog landed); Tier 2 steady (drift re-check); Tier 3 baseline warm (P1/P2 carried for Robert). No feature code — the first code port remains a major call waiting for the council or Robert's direct go.
+- **29-minute loop re-armed:** job `9533c1c3` (`*/29 * * * *`; cron list was empty at cycle start).
+
 ## Next cycle (in order)
 
 1. Baseline hygiene (shell is back): `git status`, fetch/pull + upstream sync, sensitive-info sweep (locations only), upstream drift re-check — every cycle, cheap now.
