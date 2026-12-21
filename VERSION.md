@@ -2,9 +2,9 @@
 
 <!-- Single source of truth for version/date/build. App logic must read this, never hardcode. -->
 
-- **Version:** 0.3.29
+- **Version:** 0.3.30
 - **Date:** 2026-12-21
-- **Build:** revival-docs-cycle32
+- **Build:** revival-docs-cycle33
 - **Repo:** BOB'S GAME 2.0 — legacy, story & revival home
 - **Playable sibling:** DANCE — canonical code in UnitedBeatsLLC/dance (`node game/server.js`)
 
