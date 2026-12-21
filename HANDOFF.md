@@ -295,6 +295,15 @@
 - **Priority tiers:** Tier 1 majority (docs truth, verified hygiene); Tier 2 steady (drift re-check); Tier 3 baseline warm (P1/P2 carried for Robert). Focus stayed on `${CWD}`; no feature code — the first code port (`phase1_tracker/`) remains a major call waiting for the council or Robert's direct go.
 - **29-minute loop re-armed:** job `7c71b5c5` (`*/29 * * * *`; this session's cron list was empty at cycle start, read back after creation).
 
+## Cycle 37 update (2026-12-21)
+
+- **Verified live, no drift, nothing actionable beyond hygiene.** Edge CDP `:9222` up (200 OK, 21,839 bytes via web fetch; full list counted live via escalated `Invoke-RestMethod`: 40 targets, `claude=0 muse=1` — up from 37 in Cycle 36). **Zero `claude.ai` URLs** — `muse.ai` ≠ `claude.ai`, so the council remains blocked on Robert opening this project's Claude.ai chat in Edge. No tabs closed or reset. Dual-agent QA (M4) correctly stays unstarted: docs + scaffolds only, no UI surface. Gamedev note unchanged: playable DANCE lives upstream (`node game/server.js`); build/critic waves stay inapplicable until a code port starts.
+- **Upstream drift check (verified):** DANCE `docs/DESIGN.md` fetched fresh (200 OK) — still DESIGN **v0.5.0** (P1+P2 shipped, P3 next; 5 presets + Classic fallback; 17/17 tests **reported** upstream, not re-run here). **No drift** vs. the four phase contracts.
+- **Git verified live (escalated):** `git fetch` clean, `main...origin/main` 0/0, only branch `main` (local + `origin/main`), `git submodule status` empty, no stash; HEAD `ca40861` (0.3.33) at cycle start, working tree clean. Nothing stranded, nothing dropped. Sub-agent sandbox not retested — solo passes continue.
+- **Checks passed before commit:** dead-link crawl **0 dead / 15 links**; sensitive-info sweep **zero** credential-assignment matches (no values read or copied). P1 re-verified unchanged: `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` vs. `BUILDER-PROMPT.md` header claim (13,170 B / `eadb1ac0…`) — Robert-owned, untouched. P2 stale-ruling finding carried untouched. Repo: 21 files (20 Markdown + `prompts.txt`), docs + scaffolds only, no runnable code.
+- **Priority tiers:** Tier 1 majority (docs truth, verified hygiene); Tier 2 steady (drift re-check); Tier 3 baseline warm (P1/P2 carried for Robert). Focus stayed on `${CWD}`; no feature code — the first code port (`phase1_tracker/`) remains a major call waiting for the council or Robert's direct go.
+- **29-minute loop:** job `7c71b5c5` (`*/29 * * * *`) confirmed still live via cron list read-back (fire_count 1) — no duplicate job created this cycle.
+
 ## Next cycle (in order)
 
 1. Baseline hygiene (shell is back): `git status`, fetch/pull + upstream sync, sensitive-info sweep (locations only), upstream drift re-check — every cycle, cheap now.
