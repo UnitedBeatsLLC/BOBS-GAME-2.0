@@ -399,6 +399,15 @@
 - **Priority tiers this cycle:** Tier 1 (docs truth, verified baseline hygiene) took the majority; Tier 2 steady (upstream drift re-check, contract truth); Tier 3 baseline kept warm (prompt-provenance P1 and stale-ruling P2 findings carried forward untouched for Robert). Focus stayed on `${CWD}` per the directive; no feature code written — the first code port (`phase1_tracker/`) remains a major call waiting for the council or Robert's direct go.
 - **29-minute loop re-armed:** job `432e3dc8` (`*/29 * * * *`; this session's cron list was empty at cycle start, read back after creation).
 
+## Cycle 49 update (2026-12-21)
+
+- **Verified live, no drift, nothing actionable beyond hygiene.** Non-escalated shell failed again (`windows_elevated setup_required`), but escalated execution works: `git fetch` clean, `main...origin/main` synced, only branch `main` (local + `origin/main`), `git submodule status` empty, no stash; HEAD `65d141b` (0.3.45) at cycle start, working tree clean. Nothing stranded, nothing dropped. Sub-agent sandbox not retested — solo passes continue.
+- **Edge CDP `:9222`: VERIFIED LIVE, full count.** Escalated `Invoke-RestMethod` full-list count: **25 targets, `claude=0 muse=1`** — `https://muse.ai/` ("(4) Chat — Bobbi") present, but still **zero `claude.ai` URLs**, so the Gemini/ChatGPT/Muse council remains blocked on Robert opening this project's Claude.ai chat in Edge. Visible targets also include Borg, HyperNexus, DANCE Controller (`localhost:4176/controller.html`), and MasterBeat. No tabs were closed or reset. Dual-agent QA (M4) correctly stays unstarted: docs + scaffolds only, no UI surface to crawl. Gamedev note unchanged: playable DANCE lives upstream (`node game/server.js`); build/critic waves stay inapplicable here until a code port starts.
+- **Upstream drift check (verified):** DANCE `docs/DESIGN.md` fetched fresh (200 OK) — still DESIGN **v0.5.0** (P1+P2 shipped, P3 next; 17/17 tests **reported** upstream, not re-run here). **No drift** vs. the four phase contracts; no contract edits needed.
+- **Checks passed before commit (autonomy ladder):** dead-link crawl **0 dead / 15 links**; sensitive-info sweep **zero** credential-assignment matches, no values read or copied. P1 prompt-provenance finding re-verified unchanged: `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` vs. the `BUILDER-PROMPT.md` header claim (13,170 B / `eadb1ac0…`) — canonical text untouched pending Robert. P2 stale-ruling finding carried untouched.
+- **Priority tiers this cycle:** Tier 1 (docs truth, verified baseline hygiene) took the majority; Tier 2 steady (upstream drift re-check, contract truth); Tier 3 baseline kept warm (P1/P2 findings carried untouched). No feature code written — the first code port remains a major call waiting for the council or Robert's direct go.
+- **29-minute loop re-armed:** job `5609ca67` (`*/29 * * * *`; this session's cron list was empty at cycle start).
+
 ## Next cycle (in order)
 
 1. Baseline hygiene (shell is back): `git status`, fetch/pull + upstream sync, sensitive-info sweep (locations only), upstream drift re-check — every cycle, cheap now.
