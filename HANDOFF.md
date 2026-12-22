@@ -539,3 +539,7 @@
 ## Kill switch & limits
 
 Robert's word stops any leg instantly. Billing, credentials, irreversible actions, and third-party rights/data always go to Robert. Secrets never enter repo files, `.env`, memory files, or chat.
+
+## Cycle 64 update (2026-12-22)
+
+- **Verified live:** escalated git fetch clean, synced `main...origin/main`, only `main`, no submodules, 21 files, HEAD `d3b1474` at start. Edge CDP `:9222` 200 OK 22,270 B, 34 targets, `claude=0 muse=1` — zero `claude.ai` URLs, council still blocked on Robert. Upstream README+DESIGN 200 OK cache miss, still v0.5.0, no drift. Checks passed: 0 dead/15 links, sensitive zero, prompts 13,270 B/`72d66f0d…`. Version 0.3.61. Loop `5f5a8675` (`*/29 * * * *`). Nothing else actionable; code port waits for council/Robert go.
