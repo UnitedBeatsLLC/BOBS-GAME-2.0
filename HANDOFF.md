@@ -740,3 +740,11 @@ Robert's word stops any leg instantly. Billing, credentials, irreversible action
 - Checks passed: dead-link **0 dead / 15 links**; sensitive sweep **zero**; `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` vs header claim — Robert-owned, untouched. P1/P2 carried untouched.
 - **Priority tiers:** Tier 1 majority (backlog landed, verified baseline); Tier 2 steady (drift re-check); Tier 3 baseline (P1/P2 carried). First code port waits for council or Robert's direct go.
 - **29-minute loop:** already armed as job `d2685649` (`*/29 * * * *`); not duplicated.
+
+## Cycle 87 update (2026-12-22)
+
+- **Verified live locally; CDP + drift UNKNOWN (network denied); nothing actionable beyond hygiene.** Gamedev skill loaded first; build/critic waves stay inapplicable (docs + scaffolds only, playable DANCE lives upstream). Escalated PowerShell works: `git fetch` clean, `main...origin/main` synced, only `main`, `git submodule status` empty, HEAD `d90cafb` (0.3.83), working tree clean. Nothing stranded. This cycle's refresh committed/pushed as **0.3.84** after local checks, read back from origin.
+- **Network checks UNKNOWN:** all three web fetches (CDP `/json/list`, upstream README, DESIGN) failed `network access denied` — no fresh verdict claimed, not routed around; last verified Cycle 86 (CDP 4 targets `claude=0 muse=0`; DESIGN v0.5.0 no drift). Council remains blocked on Robert opening this project's Claude.ai chat in Edge. No tabs touched. M4 stays unstarted.
+- Checks passed: dead-link **0 dead / 15 links**; sensitive sweep **zero**; `prompts.txt` 13,270 B / `72d66f0d…` vs header claim — Robert-owned, untouched. P1/P2 carried.
+- **Priority tiers:** Tier 1 majority (verified baseline); Tier 2 steady (contract truth held — no edits, drift unknown not absent); Tier 3 baseline (P1/P2 carried). First code port waits for council/Robert go.
+- **29-minute loop:** already armed as job `d2685649`; not duplicated.
