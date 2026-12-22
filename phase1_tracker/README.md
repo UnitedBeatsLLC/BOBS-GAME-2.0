@@ -10,7 +10,7 @@ Webcam input, pose estimation, and a smoothed live skeleton overlay for DANCE.
 - Six moves (`game/moves.js`), one per bar, 8-move phrases; best-pose-in-window scoring (PERFECT/GREAT/GOOD/MISS), independent per-dancer `PlayerTracker`, no fail state.
 - Three input doors, one scoring core, all shipped upstream: (1) Camera + MediaPipe Pose (v0.3.0 + v0.2.x) — `game/posefeed.js` converts landmarks to poses, `game/zones.js` `ZoneAssigner` splits one frame into 4 stable slots with velocity-predicted matching; hooks are `window.__dancePersons(persons)` (multi-pose) and `window.__dancePose(playerIndex, pose)` (single slot); (2) Mirror mode Q/W/E/R/T/Y (always available, zero scoring drift); (3) Phone-as-controller (v0.4.0) — `game/controller.js` room, `/api/controller/join|pose|leave`, TV polls `/api/tv/state` every 400 ms.
 - Camera frames are processed on-device; no video leaves the TV by design.
-- Upstream P1 (done): MediaPipe Pose wiring + dancer-zone splitting. P2 (done): phone controllers + set builder (v0.5.0). P3 (next): living-room display polish. The Cycle 2 "P1 pending / phone roadmap" framing is stale and is removed.
+- Upstream P1 (done): MediaPipe Pose wiring + dancer-zone splitting. P2 (done): phone controllers + set builder (v0.5.0). P3 (done 2026-12-22): living-room display polish — big-screen typography 44px/20px, Next 4-move preview + dim canvas silhouettes via `renderPreview`. The Cycle 2 "P1 pending / phone roadmap" framing is stale and is removed.
 
 ## Port contract (what lands here, when the port runs)
 

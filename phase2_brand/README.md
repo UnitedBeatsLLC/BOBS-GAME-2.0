@@ -7,7 +7,7 @@ Movement-reactive trails, particles, avatar styling, and Love Bug hand-following
 ## Upstream facts (verified from upstream docs)
 
 - Upstream DESIGN v0.5.0 specifies moves, scoring, and input paths only. It names **no** trails, particles, avatar styling, or Love Bug system — brand visuals are **unknown** upstream, not a documented feature to port.
-- The only display item upstream does name is roadmap P3 (next): living-room display polish (big-screen typography, phrase preview silhouettes) — that belongs to `phase4_event/`, not here.
+- The only display item upstream does name is roadmap P3 (done 2026-12-22): living-room display polish (big-screen typography 44px/20px, Next 4-move preview + dim canvas silhouettes via `renderPreview`) — that belongs to `phase4_event/`, not here.
 - Constraint that does bind this phase: scoring is best-pose-in-window per dancer (`PlayerTracker`, no fail state), and visuals must never feed back into or distort that core.
 
 ## Port contract (proposed — needs Robert/upstream go before code)

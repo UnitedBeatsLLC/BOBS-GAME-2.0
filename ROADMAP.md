@@ -30,7 +30,7 @@ Priority tiers are dynamic: re-rank as facts or bottlenecks shift. Tier 3 is nev
 |---|---|---|
 | M1 — Docs spine | VERSION/VISION/ROADMAP/TODO/DEPLOY/IDEAS/CHANGELOG/HANDOFF/MEMORY present and matching repo reality | Done — verified Cycle 6 by full read-back (19 Markdown files) |
 | M2 — Verified baseline | Git state, branch/submodule inventory, and build check recorded from live commands | Done — verified Cycle 14 by live git commands (synced to origin `09281cf`, only `main`, no submodules, 0 dead links) |
-| M3 — First tested port | One phase area ported from upstream with tests and attribution | Contracts written for all four phases (Cycles 2–3), refreshed to upstream v0.5.0 in Cycle 10 (P1+P2 now shipped upstream); code port not started — waits for council / Robert's go (major call, directive §2) |
+| M3 — First tested port | One phase area ported from upstream with tests and attribution | Contracts written for all four phases (Cycles 2–3), refreshed to upstream v0.5.0 in Cycle 10 (P1+P2 shipped) and Cycle 79 (P3 display polish shipped upstream 2026-12-22); code port not started — waits for council / Robert's go (major call, directive §2) |
 | M4 — Dual-agent QA | Edge CDP (:9222) + Muse.ai sweep over every route/control, zero blocking defects | Not started — no UI surface in this repo yet |
 
 ## Scope gate
