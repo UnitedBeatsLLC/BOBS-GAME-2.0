@@ -838,3 +838,12 @@ Robert's word stops any leg instantly. Billing, credentials, irreversible action
 - Checks passed: dead-link **0 dead / 15 links**; sensitive sweep **zero** matches over 21 files (no values copied); `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` vs header claim (13,170 B / `eadb1ac0…`) — Robert-owned, untouched. P1/P2 carried.
 - **Portfolio & tiers:** Tier 1 majority; Tier 2 steady; Tier 3 baseline warm. No feature code — first port waits for council or Robert's direct go.
 - **29-minute loop re-armed this cycle** (cron list was empty at cycle start; see report job id).
+
+## Cycle 98 update (2026-12-23)
+
+- **Shell verified via escalated execution; CDP down; no drift; nothing actionable beyond hygiene.** Gamedev skill loaded first; build/critic waves stay inapplicable (docs + scaffolds only, playable DANCE lives upstream in `UnitedBeatsLLC/dance`, `node game/server.js`). Non-escalated PowerShell failed (`windows_elevated setup_required`, not retried as same-mode), escalated works: `git fetch` clean, `main...origin/main` synced 0/0, only `main`, `git submodule status` empty, recursive update clean, HEAD `43127de` (0.3.94) at cycle start, working tree clean, 21 files. Nothing stranded. This cycle's refresh is committed and pushed as **0.3.95** after checks passed, then read back from origin. Solo pass continued.
+- **Edge CDP `:9222`: VERIFIED DOWN** (connection refused, os error 10061; count **unknown**; last verified live Cycle 97, 11 targets, `claude=0 muse=0`, zero `claude.ai` URLs), so the Gemini/ChatGPT/Muse council remains blocked on Robert opening this project's Claude.ai chat in Edge and keeping `:9222` listening. No tabs touched. M4 stays unstarted: no UI surface.
+- **Upstream drift: NO DRIFT (verified)** — README (200 OK, 1,424 B, cache miss) + DESIGN (200 OK, 3,198 B, cache miss, v0.5.0, P1+P2+P3 done, P0 gate 20/20 **reported** upstream, not re-run here) match phase contracts (spot-checked `phase1_tracker/`). No edits needed.
+- Checks passed: dead-link **0 dead / 15 links**; sensitive sweep **zero** matches over 21 files (no values copied); `prompts.txt` 13,270 B / SHA-256 `72d66f0d…` vs header claim (13,170 B / `eadb1ac0…`) — Robert-owned, untouched. P1/P2 carried.
+- **Portfolio & tiers:** Tier 1 majority; Tier 2 steady; Tier 3 baseline warm. No feature code — first port waits for council or Robert's direct go.
+- **29-minute loop re-armed:** job `6db9a3c3` (`*/29 * * * *`, this session's cron list was empty at cycle start).
